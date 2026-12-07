@@ -1,0 +1,13 @@
+{
+  "name": "professional-cv-tolls",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Free CV builder with Gemini AI writing assistance",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  }
+}
